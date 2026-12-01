@@ -1,37 +1,7 @@
-# Apps Overlay Services
+# Retired repository
 
-> [!IMPORTANT]
-> This repository is deprecated and must not receive new protocol or runtime
-> changes. The canonical Apps topic manager and lookup service now live in
-> [`@bsv/overlay-topics`](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/overlays/topics/src/apps),
-> with the deployable overlay server in
-> [`bsv-blockchain/ts-stack`](https://github.com/bsv-blockchain/ts-stack/tree/main/infra/overlay-server).
-> Existing operators should migrate to TS Stack. This repository remains
-> temporarily available only to document and support that runtime transition.
+Development has moved to [packages/overlays/topics/src/apps](https://github.com/bsv-blockchain/ts-stack/tree/main/packages/overlays/topics/src/apps) in TS Stack. The Apps topic manager and lookup service ship in @bsv/overlay-topics. The [deployable overlay server](https://github.com/bsv-blockchain/ts-stack/tree/main/infra/overlay-server) consumes those implementations.
 
-Apps Overlay Services is a BSV overlay implementation that powers a decentralized, on-chain **Metanet App Catalog** using the PushDrop protocol.  
-It supports publishing and resolving app metadata using the standard BSV SDK TopicBroadcaster and LookupResolver.
+This repository preserves the historical source, releases and discussions. Direct new contributions to the maintained source linked above.
 
-This repo includes:
-
-- A **Topic Manager**: defines which UTXOs are admissible to the overlay
-- A **Storage Manager**: persistently manages app catalog data using MongoDB
-- A **Lookup Service**: enables fast app discovery by name, domain, or publisher
-
-## App Metadata Schema
-Each published Metanet app is represented by a signed PushDrop token with the following data schema:
-
-```json
-{
-  "version": "0.1.0",
-  "name": "Tempo",
-  "description": "Feel the beat!",
-  "icon": "https://tempomusic.net/favicon.ico",
-  "httpURL": "https://tempomusic.net",
-  "uhrpURL": "uhrp://xyczbfdsfs...",
-  "domain": "tempomusic.net",
-  "publisher": "identityKeyGoesHere",
-  "release_date": "2025-06-12T12:00:00Z"
-}
-```
-Optional fields include: short_name, category, tags, banner_image_url, changelog, screenshot_urls.
+[README before retirement](https://github.com/bsv-blockchain/apps-overlay-services/blob/ec33499558502ae4b7b9c6099a0842ef290d3bf0/README.md)
